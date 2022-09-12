@@ -1,9 +1,3 @@
-# Getting Started
-
-Meeting Notes
-
-Sept 12 2022
-
 # Action Items After
 
 Write out a txt file with a list of questions
