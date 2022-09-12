@@ -17,6 +17,6 @@ XRP Documentation Sections:
 [XRPL Org](https://github.com/XRPLF)
 
 
-### Point of Contacts
+## Point of Contacts
 
 [Adam Pets](https://ampetz.github.io)
