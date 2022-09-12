@@ -1,6 +1,10 @@
 # Goals
 
 Write out a txt file with a list of questions
+Run through the quick start through every step
+- Tutorial
+- Concepts
+
 Roles
 
 # Questions
