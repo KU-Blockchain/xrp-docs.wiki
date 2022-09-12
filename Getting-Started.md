@@ -1,7 +1,7 @@
 # Goals
 
-Write out a txt file with a list of questions
-Run through the quick start through every step
+1. Write out a txt file with a list of questions for Perry
+2. Run through the (XRP Ledger Docs)[https://xrpl.org/introduction.html]
 - Tutorial
 - Concepts
 
