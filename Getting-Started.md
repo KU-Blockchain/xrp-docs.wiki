@@ -1,4 +1,4 @@
-# Action Items After
+# Goals
 
 Write out a txt file with a list of questions
 Roles
@@ -11,12 +11,6 @@ Roles
 - What language do we read and write out of the blockchain from?
 - Reading, Writing, Cloning onto the XRP chain
 - How to onboard a the Health Ledger onto a pre-existing chain?
-
-# Notes
-
-# Points of Contact
-
-Adam - Research Assistant
 
 XRP Project's
 
